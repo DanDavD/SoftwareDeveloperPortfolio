@@ -93,11 +93,11 @@ function render(project) {
     [links.play, 'Play in the browser', 'i-play'],
     [links.demo, 'Live demo', 'i-external'],
     [links.store, 'Get it on the Chrome Web Store', 'i-store'],
+    [links.site, 'Website', 'i-external'],
+    [links.release, links.release ? `Release ${links.release.split('/').pop()}` : '', 'i-download'],
     [links.github, 'View on GitHub', 'i-github'],
     ...(links.repos ?? []).map((repo) => [repo.href, repo.label, 'i-github']),
-    [links.site, 'Website', 'i-external'],
     [links.itch, /itch\.io\/jam\//i.test(links.itch ?? '') ? 'Jam submission on Itch.io' : 'Play on Itch.io', 'i-gamepad'],
-    [links.release, links.release ? `Release ${links.release.split('/').pop()}` : '', 'i-download'],
     [links.roadmap, /trello\.com/i.test(links.roadmap ?? '') ? 'Roadmap on Trello' : 'Roadmap', 'i-board'],
   ].filter(([href]) => href);
   const left = el('div');

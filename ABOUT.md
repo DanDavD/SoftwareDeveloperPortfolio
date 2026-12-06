@@ -28,6 +28,7 @@ His experience combines commercial freelance engineering with disciplined person
 - Rapid Delivery: Engineered high-fidelity, interactive prototypes on tight schedules, including the MobiRent rental marketplace prototype delivered in a 3-day turnaround for investor pitching.
 
 ### Developer Tooling & Distributed Systems
+- Real-Time AI Interpretation: Architected and shipped DualAI (v1.2.13), a cross-platform desktop voice interpretation suite (Electron 45, React 19, TypeScript, Silero VAD ONNX) backed by a Zero-Trust Fly.io WebSocket gateway serving 60 Soniox languages, a hedged Gemini 3.5 Flash-Lite router, Supabase Force RLS quotas, and Paddle billing.
 - Local AI Engineering: Architected Hermes Agent Suite, an autonomous desktop workbench in FastAPI, Next.js, and Swift that coordinates a 5-agent engineering pipeline, provides in-composer prompt optimization, and performs surgical code diffing directly to disk.
 - Browser Automation: Published Universal AI Sync on the Chrome Web Store (Manifest V3), synchronizing conversations across Claude, ChatGPT, Gemini, and Copilot through customized DOM scrapers and event-injection pipelines.
 - Spatial Routing: Led route optimization and spatial modeling for CleanCity SPS, earning 4th place out of 14 engineering teams at the UNITEC Puzzle Hackathon 2026.
