@@ -275,6 +275,7 @@ main > section { margin-top: var(--section); }
 .work__item[data-project='godboard'] { --project: #e8a838; }
 .work__item[data-project='horde-carnage'] { --project: #d9583f; }
 .work__item[data-project='echo-protocol'] { --project: #5fd0d6; }
+.work__item[data-project='dualai'] { --project: #38bdf8; }
 .work__item[data-project='hermes-agent-suite'] { --project: #cbd5e1; }
 .work__item[data-project='universal-ai-sync'] { --project: #8f8cff; }
 .work__item[data-project='cleancity-sps'] { --project: #00d26a; }
@@ -728,6 +729,14 @@ main > section { margin-top: var(--section); }
   --project-line: rgb(95 208 214 / 0.38);
   --project-tint: #0f1516;
 }
+/* DualAI: crisp acoustic sky blue meeting live translation emerald */
+.modal[data-project='dualai'] {
+  --project: #38bdf8;
+  --project-hover: #7dd3fc;
+  --project-ink: #04131c;
+  --project-line: rgb(56 189 248 / 0.38);
+  --project-tint: #09131a;
+}
 /* Hermes Agent Suite: autonomous terminal titanium slate */
 .modal[data-project='hermes-agent-suite'] {
   --project: #cbd5e1;
@@ -846,6 +855,12 @@ main > section { margin-top: var(--section); }
 /* Horde Carnage: embers rising from under the title */
 .modal[data-project='horde-carnage'] .modal__banner::before {
   background: radial-gradient(ellipse 70% 60% at 15% 110%, rgb(217 88 63 / 0.4), transparent 70%);
+}
+/* DualAI: live blue original stream meeting emerald translation pane */
+.modal[data-project='dualai'] .modal__banner::before {
+  background:
+    radial-gradient(ellipse 50% 60% at 10% 108%, rgb(56 189 248 / 0.34), transparent 70%),
+    radial-gradient(ellipse 48% 55% at 38% 108%, rgb(52 211 153 / 0.26), transparent 70%);
 }
 /* Hermes Agent Suite: emerald glow and electric cyan pulse across the terminal */
 .modal[data-project='hermes-agent-suite'] .modal__banner::before {

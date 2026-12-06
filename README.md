@@ -47,6 +47,13 @@ Interactive rental marketplace prototype for furniture and appliances built for 
 
 Tools and platforms built to solve real workflow bottlenecks, architectural challenges, and civic problems.
 
+### DualAI (v1.2.13)
+Cross-platform real-time voice interpretation and two-way translation desktop suite built for medical, legal, and call-center interpreters.
+- **Stack:** Electron 45, React 19, TypeScript, Tailwind CSS v4, Node.js, WebSockets, Soniox STT, Gemini 3.5 Flash-Lite, Supabase (Force RLS), Fly.io, Paddle
+- **Key Details:** 60 Soniox ISO 639-1 languages, live two-way split workspace with automatic clinical/numeric highlighting, Silero VAD v5 (ONNX Web Worker), Quick Notes scratchpad, custom CSV/JSON glossaries, and differential auto-updates (`electron-updater`).
+- **Gateway Architecture:** Zero-Trust Fly.io WebSocket/SSE gateway hardened for 100 concurrent users on 2 GB / 2 vCPU with local JWKS auth, dual bulkheads, hedged Gemini 3.5 Flash-Lite failover (P99 < 1.8s), 7s PCM ring buffer, and 25s quota batching (-88% Supabase traffic).
+- **Links:** [Website](https://dualai.universalaisync.com) | [Release v1.2.13](https://github.com/DanDavD/DualAI/releases/tag/v1.2.13) | [Repository](https://github.com/DanDavD/DualAI)
+
 ### Hermes Agent Suite (v2.0)
 Local AI engineering desktop workbench and native macOS app designed to direct multi-agent development workflows.
 - **Stack:** Python 3.11, FastAPI, Next.js 14, TypeScript, SQLite, Swift / WKWebView

@@ -30,6 +30,7 @@ const cardLinks = [
   ['demo', 'Live demo', 'i-external'],
   ['store', 'Chrome Web Store', 'i-store'],
   ['site', 'Website', 'i-external'],
+  ['release', 'Release', 'i-download'],
   ['itch', 'Itch.io', 'i-gamepad'],
   ['youtube', 'Video', 'i-youtube'],
   ['roadmap', 'Roadmap', 'i-board'],
@@ -110,7 +111,9 @@ function renderTrack(panel, list) {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
       }
-      const linkLabel = (key === 'youtube' && project.videoLabel) ? project.videoLabel : label;
+      const linkLabel = (key === 'youtube' && project.videoLabel)
+        ? project.videoLabel
+        : (key === 'release' ? `Release ${href.split('/').pop()}` : label);
       link.setAttribute('aria-label', `${linkLabel}: ${project.title} (opens in a new tab)`);
       link.append(icon(iconId), document.createTextNode(linkLabel));
       link.addEventListener('focus', () => setActive(index));
